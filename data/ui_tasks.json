@@ -1,0 +1,23 @@
+[
+  {
+    "task_id": "ui_001",
+    "image_path": "samples/dense_billing_table.png",
+    "difficulty": "high_density_small_text",
+    "question": "What is the exact status label shown for the 'API Gateway Pro' row?",
+    "expected": "Active"
+  },
+  {
+    "task_id": "ui_002",
+    "image_path": "samples/settings_toggle_grid.png",
+    "difficulty": "state_control_alignment",
+    "question": "Is 'Auto-Failover Replica' currently enabled or disabled?",
+    "expected": "Disabled"
+  },
+  {
+    "task_id": "ui_003",
+    "image_path": "samples/compressed_quota_card.png",
+    "difficulty": "low_res_compression",
+    "question": "What percentage of storage quota is currently used?",
+    "expected": "84%"
+  }
+]

@@ -1,0 +1,4 @@
+task_id,difficulty,image_path,question,expected,predicted,correct,error_bucket,latency_ms
+ui_001,high_density_small_text,samples/dense_billing_table.png,What is the exact status label shown for the 'API Gateway Pro' row?,Active,Active,True,none,0.0
+ui_002,state_control_alignment,samples/settings_toggle_grid.png,Is 'Auto-Failover Replica' currently enabled or disabled?,Disabled,Enabled,False,state_or_field_mismatch,0.0
+ui_003,low_res_compression,samples/compressed_quota_card.png,What percentage of storage quota is currently used?,84%,84%,True,none,0.0

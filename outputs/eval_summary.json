@@ -1,0 +1,45 @@
+{
+  "model": "baseline-ui-vlm",
+  "total_tasks": 3,
+  "correct": 2,
+  "accuracy_pct": 66.67,
+  "error_buckets": {
+    "none": 2,
+    "state_or_field_mismatch": 1
+  },
+  "results": [
+    {
+      "task_id": "ui_001",
+      "difficulty": "high_density_small_text",
+      "image_path": "samples/dense_billing_table.png",
+      "question": "What is the exact status label shown for the 'API Gateway Pro' row?",
+      "expected": "Active",
+      "predicted": "Active",
+      "correct": true,
+      "error_bucket": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "task_id": "ui_002",
+      "difficulty": "state_control_alignment",
+      "image_path": "samples/settings_toggle_grid.png",
+      "question": "Is 'Auto-Failover Replica' currently enabled or disabled?",
+      "expected": "Disabled",
+      "predicted": "Enabled",
+      "correct": false,
+      "error_bucket": "state_or_field_mismatch",
+      "latency_ms": 0.0
+    },
+    {
+      "task_id": "ui_003",
+      "difficulty": "low_res_compression",
+      "image_path": "samples/compressed_quota_card.png",
+      "question": "What percentage of storage quota is currently used?",
+      "expected": "84%",
+      "predicted": "84%",
+      "correct": true,
+      "error_bucket": "none",
+      "latency_ms": 0.0
+    }
+  ]
+}
