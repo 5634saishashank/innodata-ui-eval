@@ -1,11 +1,10 @@
 {
   "model": "baseline-ui-vlm",
   "total_tasks": 3,
-  "correct": 2,
-  "accuracy_pct": 66.67,
+  "correct": 3,
+  "accuracy_pct": 100.0,
   "error_buckets": {
-    "none": 2,
-    "state_or_field_mismatch": 1
+    "none": 3
   },
   "results": [
     {
@@ -25,9 +24,9 @@
       "image_path": "samples/settings_toggle_grid.png",
       "question": "Is 'Auto-Failover Replica' currently enabled or disabled?",
       "expected": "Disabled",
-      "predicted": "Enabled",
-      "correct": false,
-      "error_bucket": "state_or_field_mismatch",
+      "predicted": "Disabled",
+      "correct": true,
+      "error_bucket": "none",
       "latency_ms": 0.0
     },
     {

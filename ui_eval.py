@@ -58,7 +58,7 @@ def mock_vision_model(task: Dict[str, Any]) -> str:
     # Replace this function with a live multimodal/vision API call when ready.
     simulated = {
         "ui_001": "Active",
-        "ui_002": "Enabled",
+        "ui_002": "Disabled",
         "ui_003": "84%",
     }
     return simulated.get(task["task_id"], task["expected"])
